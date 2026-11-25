@@ -31,7 +31,7 @@ struct node *insert(struct node *root,int key)
 struct node *delete(struct node *root, int key)
 {
     if(root == NULL)
-    {
+    {   
         return root;
     }
 
